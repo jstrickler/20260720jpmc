@@ -11,7 +11,10 @@ print("c, d, e", c, d, e)
 f = 20.22
 g = .0001
 h = 25.
+i = 4.9839023e22
 print("f, g, h", f, g, h)
 print()
 print("a + b", a + b)
 print("a + f", a + f)
+
+# +  - * / // ** %  += -= *= /=   etc 

@@ -3,7 +3,7 @@ b = 7
 
 print(a + b, a - b, a * b)  # normal operations
 
-print(a / b, a // b, a / -b, a // -b)   # division and floored division
+print(a / b, a // b, a / -b, a // -b)   # "true" division and floored division
   
 print(a ** b)   # exponentiation
 
