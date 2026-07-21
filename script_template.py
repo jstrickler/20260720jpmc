@@ -7,7 +7,7 @@ import sys
 
 # constants (AKA global variables -- keep these to a minimum)
 
-# main function
+# main function  (not required)
 def main(args):
     """
     This is the docstring for the main() function
@@ -26,5 +26,4 @@ def function1():
     """
     print("this is function1()")
 
-if __name__ == '__main__':
-    main(sys.argv[1:])  # Pass command line args (minus script name) to main()
+main(sys.argv[1:])  # Pass command line args (minus script name) to main()

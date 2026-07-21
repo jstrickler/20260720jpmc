@@ -1,5 +1,5 @@
 data1 = ['red', 'blue', 'green', 'purple', 'green']
-data2 = ['green', 'blue', 'yellow', 'orange']
+data2 = ['green', 'blue', 'yellow', 'orange', 'green', 'green']
 
 # create sets from lists
 set1 = set(data1)
@@ -8,6 +8,8 @@ set2 = set(data2)
 # add elements to set (ignored if already in set)
 set1.add('taupe')  
 set2.add('blue')
+set2.add('black')
+set2.add('black')
 set2.add('black')
 
 print(f"{set1 = }")
@@ -27,5 +29,5 @@ print()
 
 unique_food = set(food)  # Create set from iterable (e.g., list)
 print(f"{unique_food = }\n")
-print(f"{sorted(unique_food) = }")
+print(f"{sorted(unique_food, key=str.lower) = }")
 

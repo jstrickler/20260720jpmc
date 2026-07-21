@@ -1,6 +1,6 @@
 FILE_PATH = '../DATA/mary.txt'
 
-mary_in = open(FILE_PATH)  # open file for reading
+mary_in = open(FILE_PATH, "r")  # open file for reading
 # read file...
 mary_in.close()  # close file (easy to forget to do this!)
 

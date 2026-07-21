@@ -6,6 +6,7 @@ print(f"{h = }")
 
 def hello():
     print("Hello, world")
+    # return None
 
 h = hello()
 print(f"{h = }")
@@ -16,3 +17,7 @@ def double(x):
 d = double(10)
 print(f"{d = }")
 
+x = 5
+y = 8
+result = x + double(y)
+print(f"{result = }")
