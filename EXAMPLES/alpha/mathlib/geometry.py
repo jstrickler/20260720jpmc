@@ -40,6 +40,9 @@ def square_area(side):
     """
     return side ** 2
 
+print(f"{__name__ = }")
+
+
 if __name__ == "__main__":
     area1 = square_area(15)
     print(f"area1: {area1}")

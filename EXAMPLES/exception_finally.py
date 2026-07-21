@@ -5,7 +5,7 @@ try:
     print("z is", z)
 except TypeError as err:    # Catch TypeError
     print("Caught exception:", err)
-finally:
+finally:  # clean up any resources
     print("Don't care whether we had an exception")  # Print whether TypeError is caught or not
 
 print()

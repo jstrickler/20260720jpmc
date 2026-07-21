@@ -1,4 +1,4 @@
-from geometry import circle_area, rectangle_area, square_area
+from alpha.mathlib.geometry import circle_area, rectangle_area, square_area
 
 circle = circle_area(8)
 print(f"{circle = }")
@@ -6,5 +6,6 @@ print(f"{circle = }")
 rectangle = rectangle_area(10, 12)
 print(f"{rectangle = }")
 
-square = square_area(7.9)
+square = square_area(22)
 print(f"{square = }")
+
