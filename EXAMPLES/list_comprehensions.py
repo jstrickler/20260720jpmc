@@ -1,5 +1,6 @@
 fruits = ['watermelon', 'apple', 'mango', 'kiwi', 'apricot', 'lemon', 'guava']
 
+#        [ EXPR for VAR in ITERABLE]
 ufruits = [fruit.upper() for fruit in fruits]        # Simple transformation of all elements
 afruits = [fruit.title() for fruit in fruits if fruit.startswith('a')]  # Transformation of selected elements only
 

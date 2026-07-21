@@ -32,4 +32,10 @@ city = cities.pop(3)
 print(f"city: {city}")
 print(f"cities: {cities}\n")
 
-# del LIST[idx]  LIST.remove(value) LIST.pop() LIST.pop(idx)    
+# del LIST[idx]  LIST.remove(value) LIST.pop() LIST.pop(idx) 
+
+cities[4] = 'Durham'   
+print(f"{cities = }")
+print(f"{cities[0] = }")
+print(f"{cities[3] = }")
+

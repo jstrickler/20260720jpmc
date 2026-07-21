@@ -9,4 +9,7 @@ while True:  # Loop "forever"
         break  # Exit loop
 
     quantity = int(raw_quantity)  # could validate via try/except
-    print(f"sending {quantity} ticket(s)")
+    if (quantity > 0) and (quantity < 33):
+        print(f"sending {quantity} ticket(s)")
+    else:
+        print("invalid quantity -- please enter within range of 1-32")
